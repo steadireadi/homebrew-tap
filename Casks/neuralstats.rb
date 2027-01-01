@@ -1,6 +1,6 @@
 cask "neuralstats" do
-  version "1.0.1"
-  sha256 "162a607f29c39d6f9bd95ecf89508a062fdf9ace965efd333d8fec2bed6a68e7"
+  version "1.0.2"
+  sha256 "3ff37a7355606b0495783bdd7f67bf66a42352395b8061b0e3bb903afab2dc58"
 
   url "https://neuralstats.app/downloads/NeuralStats.dmg"
   name "NeuralStats"
